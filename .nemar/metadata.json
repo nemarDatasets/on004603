@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual Attribute-Specific Contextual Trajectory Paradigm",
-  "description": "This dataset comprises EEG recordings from 37 healthy young adults performing a visual contextual trajectory paradigm (CTP) designed to investigate attribute-specific prediction errors. Participants viewed sequences of visual stimuli where the onset of a bound stimulus either violated or maintained established trajectories in brightness, size, or orientation. The dataset enables investigation of neural mechanisms underlying visual prediction and contextual processing.",
-  "methods_description": "EEG data were recorded from 37 subjects (age <35 years, normal or corrected-to-normal vision, no neurological disorders) during a visual contextual trajectory paradigm. Subjects completed trials in which visual stimulus onsets either violated or maintained established trajectories across three visual attributes: brightness, size, and orientation.",
+  "description": "This dataset contains EEG recordings from 37 healthy adult subjects who completed a novel visual contextual trajectory paradigm (CTP) designed to probe predictive processing of attribute-specific violations. Stimuli involved a bound object whose brightness, size, or orientation could deviate from an established trajectory, with control trials containing no violation. The dataset supports investigation of attribute-specific prediction error responses in the visual system.",
+  "methods_description": "37 subjects with normal or corrected-to-normal vision, no history of neurological disorder, and under 35 years of age completed a visual contextual trajectory paradigm (CTP) in which a bound stimulus's onset could violate an established trajectory in brightness, size, or orientation, with control trials containing no violation.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -18,18 +18,15 @@
       "term": "EEG"
     },
     {
+      "term": "prediction error"
+    },
+    {
       "term": "Visual Perception",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
     },
     {
-      "term": "prediction error"
-    },
-    {
-      "term": "contextual processing"
-    },
-    {
-      "term": "visual attributes"
+      "term": "predictive coding"
     },
     {
       "term": "event-related potentials"
@@ -42,19 +39,19 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on004603",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.1016/j.cortex.2023.08.004",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "IsSupplementTo"
     },
     {
       "identifier": "10.18112/openneuro.ds004603.v1.1.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on004603",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
