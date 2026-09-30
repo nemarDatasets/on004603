@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual Attribute-Specific Contextual Trajectory Paradigm",
-  "description": "This dataset contains EEG recordings from 37 healthy adult subjects who completed a novel visual contextual trajectory paradigm (CTP) designed to probe predictive processing of attribute-specific violations. Stimuli involved a bound object whose brightness, size, or orientation could deviate from an established trajectory, with control trials containing no violation. The dataset supports investigation of attribute-specific prediction error responses in the visual system.",
-  "methods_description": "37 subjects with normal or corrected-to-normal vision, no history of neurological disorder, and under 35 years of age completed a visual contextual trajectory paradigm (CTP) in which a bound stimulus's onset could violate an established trajectory in brightness, size, or orientation, with control trials containing no violation.",
+  "description": "EEG recordings from 37 healthy adult participants (under 35 years, normal or corrected-to-normal vision) performing a visual contextual trajectory paradigm. In this paradigm, the onset of a bound stimulus violated an established trajectory in brightness, size, or orientation, while control trials contained no violation. The dataset supports investigation of attribute-specific prediction error and expectation signals in visual processing.",
+  "methods_description": "Participants completed a contextual trajectory paradigm in which a stimulus followed an established trajectory and its onset violated the expected value of one attribute (brightness, size, or orientation). Control trials had no violation. Full methods are given in the associated published paper.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -18,18 +18,19 @@
       "term": "EEG"
     },
     {
+      "term": "visual perception"
+    },
+    {
       "term": "prediction error"
     },
     {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+      "term": "expectation"
     },
     {
       "term": "predictive coding"
     },
     {
-      "term": "event-related potentials"
+      "term": "contextual trajectory paradigm"
     }
   ],
   "related_identifiers": [
@@ -41,7 +42,7 @@
     {
       "identifier": "10.1016/j.cortex.2023.08.004",
       "identifier_type": "DOI",
-      "relation_type": "IsSupplementTo"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.18112/openneuro.ds004603.v1.1.0",
@@ -61,7 +62,7 @@
     "eeg"
   ],
   "sizes": [
-    "42.0 GB (241 files)"
+    "39.13 GB (241 files)"
   ],
   "formats": [
     ".csv",
